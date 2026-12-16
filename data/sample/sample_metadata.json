@@ -1,0 +1,19 @@
+{
+  "name": "A21 Synthetic Educational & AI/ML Corpus",
+  "is_synthetic": true,
+  "seed": 42,
+  "total_records": 5200,
+  "planted_distribution": {
+    "clean": 3300,
+    "exact_duplicate": 450,
+    "near_duplicate": 350,
+    "noisy": 250,
+    "very_short": 200,
+    "non_target_language": 200,
+    "empty": 150,
+    "toxic": 120,
+    "pii_embedded": 100,
+    "very_long": 80
+  },
+  "disclaimer": "100% synthetic dataset generated programmatically for demonstrating data curation, deduplication, quality scoring, and retrieval benchmarking."
+}

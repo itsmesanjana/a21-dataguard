@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+
+# SQLite & generated data
+*.db
+*.sqlite
+*.sqlite3
+data/processed/*
+!data/processed/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+
+# Logs & caches
+logs/
+*.log
+.pytest_cache/
+.cache/
+.huggingface/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
